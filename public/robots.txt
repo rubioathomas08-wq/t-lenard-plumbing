@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://t-lenard-plumbing.vercel.app/sitemap.xml
